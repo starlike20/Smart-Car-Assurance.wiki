@@ -1,3 +1,4 @@
 
-<img width="1241" height="1755" alt="Diagramme sans nom drawio1_page-0001" src="https://github.com/user-attachments/assets/d6b48220-ab72-4b48-acc8-4fe9ed550680" />
+<img width="1755" height="1241" alt="Diagramme sans nom drawio1_page-00011" src="https://github.com/user-attachments/assets/1b8ab705-8c3c-4d40-9169-8c334be5ba85" />
+
 l'architecture actuelle sera sujet a beaucoup de modification
